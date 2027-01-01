@@ -15,12 +15,12 @@ Lighthouse performance, accessibility, best practices, and SEO audit for the liv
 
 ## Screenshots
 - Before: `images/lighthouse-before.png`
-- After: `images/lighthouse-after.png` *(add after re-running Lighthouse)*
+- After: `images/lighthouse-after.png`
 
 ## Comparison (Before vs. After)
 | Category / Metric | Before | After |
 | :--- | :---: | :---: |
-| Performance | 90 | TBD |
-| Accessibility | 100 | TBD |
-| Best Practices | 96 | TBD |
-| SEO | 90 | TBD |
+| Performance | 90 | 100 |
+| Accessibility | 100 | 100 |
+| Best Practices | 96 | 96 |
+| SEO | 90 | 100 |
